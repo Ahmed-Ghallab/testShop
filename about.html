@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fresh & tasty Food and Beverage online shop."
+    />
+    <title>CoffeeShop | about</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-gKwIGY3WsxN0pW1h6O2q4AR0i9v0vZ8qS3ElvG1l2Qm0f1q3bS0Q7qfM2w6c/5O2Y8vQYV0m1QyCh8oVw4Z9xg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-grid">
+        <a class="logo" href="index.html" aria-label="F&B Shop Home">
+          <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+          <span>F&amp;B <em>Shop</em></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+          <button
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+          <ul class="nav-links">
+            <li><a href="index.html" class="">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a class="icon-btn" href="products.html" aria-label="Search"
+            ><i class="fa-solid fa-magnifying-glass"></i
+          ></a>
+          <a class="icon-btn" href="#" aria-label="Cart"
+            ><i class="fa-solid fa-cart-shopping"></i
+          ></a>
+          <a class="icon-btn" href="#" aria-label="Account"
+            ><i class="fa-solid fa-user"></i
+          ></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="page-title">About Us</h1>
+          <p class="page-subtitle">Crafting flavor since 2000.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container about-grid">
+          <div>
+            <h2>Our Story</h2>
+            <p>
+              F&amp;B Shop was born from a simple idea: great food and drinks,
+              made from honest ingredients, should be easy to enjoy anytime. We
+              blend culinary passion with thoughtful sourcing to bring you a
+              menu that’s both exciting and nourishing.
+            </p>
+            <p>
+              From our first pop-up kitchen in Cairo to thousands of happy
+              customers, we’ve stayed true to our mission—keep it fresh, fast
+              and friendly.
+            </p>
+          </div>
+          <div class="about-media">
+            <img
+              src="https://placehold.co/400"
+              alt="Team preparing fresh food"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container stats-grid">
+          <div class="stat">
+            <span class="stat-num">10k+</span>
+            <span class="stat-label">Orders</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">30 min</span>
+            <span class="stat-label">Avg Delivery</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4.9★</span>
+            <span class="stat-label">Avg Rating</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>F&amp;B Shop</h4>
+          <p>Fresh, tasty and delivered fast. Your daily dose of delight.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-phone"></i> +20 127 234 5678</li>
+            <li><i class="fa-solid fa-envelope"></i> support@coffeeshop.example</li>
+            <li><i class="fa-solid fa-location-dot"></i> Alexandria, Egypt</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow us</h4>
+          <div class="socials">
+            <a aria-label="Instagram" href="#"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a aria-label="Facebook" href="#"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a aria-label="X" href="#"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a aria-label="YouTube" href="#"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        © <span id="year"></span> CoffeeShop. All rights reserved.
+      </div>
+    </footer>
+    <script>
+      // Mobile nav toggle & active link
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector(".nav-links");
+      const header = document.querySelector(".site-header");
+      if (toggle) {
+        toggle.addEventListener("click", () => {
+          const exp = toggle.getAttribute("aria-expanded") === "true";
+          toggle.setAttribute("aria-expanded", String(!exp));
+          nav.classList.toggle("open");
+        });
+      }
+      // Active link
+      const current = location.pathname.split("/").pop() || "index.html";
+      document.querySelectorAll(".nav-links a").forEach((a) => {
+        if (a.getAttribute("href") === current) a.classList.add("active");
+      });
+      // Year
+      const y = document.getElementById("year");
+      if (y) y.textContent = new Date().getFullYear();
+      // Sticky header shadow
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 10) header.classList.add("scrolled");
+        else header.classList.remove("scrolled");
+      });
+    </script>
+  </body>
+</html>
